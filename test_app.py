@@ -9,7 +9,7 @@ def test_adiciona_tarefa_com_nome_valido():
     tarefa = gerenciador.adicionar("Estudar CI/CD")
 
     assert tarefa["id"] == 1
-    assert tarefa["nome"] == "Estudar CI/CD"
+    assert tarefa["nome"] == "Estudar CI/CD errado"
     assert tarefa["concluida"] is False
 
 
